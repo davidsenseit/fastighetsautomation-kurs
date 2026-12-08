@@ -10,10 +10,10 @@ Discovery-learning 0.2.0, utkast. Gemensam grund för VVS, EL, ledning, beställ
 | L04 | K04 | L03 | Integration = all styrning | K07/K08 | Identifiera gränssnitt |
 | L05 | K05 | L01/L02/L03 | Energioptimering = sänkt funktion | K08 | Resonera om avvägning |
 | L06 | K06 | L04 | Standard = lagkrav | K08 | Beskriva verifierbart krav |
-| L07 | K07 | L03/L04/L06 | Öppet protokoll = rådighet | K08 | Skilja egenskaper |
+| L07 | K07 | L03/L04/L06 | Öppet protokoll = rådighet; detaljkrav vid leverans = framtida ändringsrätt; högre investering = garanterad besparing | K08 | Skilja kravställning, interoperabilitet, rådighet, utbytbarhet och kostnad |
 | L08 | K08 | L01–L07 | Val = bevis på förståelse | Nytt scenario | Självständig tillämpning |
 
-K02: slinga med återkoppling, annars textkedja. K03: nivådiagram, annars numrerade nivåer. K04/K07: jämförelse i tabell eller text. Övriga: kort berättelse och samtal. Inga dekorationskrav. All information kan återges i text. Ett val är igenkänning; självständig förklaring är återkallning; nytt problem är överföring. Deltagaren kan fortsätta utan obligatorisk quiz. Ingen långtidsretention hävdas utan test.
+K02: slinga med återkoppling, annars textkedja. K03: nivådiagram, annars numrerade nivåer. K04: jämförelse i tabell eller text. K07: stegvis jämförelse av kravställning och rådighet, framtida händelser, valfri tidslinje för delsystem och två fiktiva kostnadsscenarier med samma axlar och fasta data. Visa ett moment i taget; tabeller och text ger samma kärninsikter. Övriga: kort berättelse och samtal. Inga dekorationskrav. All information kan återges i text. Ett val är igenkänning; självständig förklaring är återkallning; nytt problem är överföring. Deltagaren kan fortsätta utan obligatorisk quiz. Ingen långtidsretention hävdas utan test.
 
 ## Obligatorisk hantering av svarsalternativ
 
