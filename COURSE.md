@@ -152,7 +152,7 @@ Beställaren i Eken ska välja styrning till ett nytt ventilationsaggregat. Båd
 - **Exempel A – integrerad leverantörslösning:** aggregatet levereras med egen fabriksstyrning. Beställaren kravställer funktion och gränssnitt, väljer bland produktens möjligheter och avtalar om eventuella specialanpassningar. I exemplet är den interna programmiljön inte tillgänglig för fri ändring av beställaren eller andra aktörer.
 - **Exempel B – styrning i beställarens automationsmiljö:** aggregatets styrning projekteras och programmeras för beställarens krav. I exemplet ingår redigerbara program och dokumentationsoriginal, avtalade ändrings- och användningsrättigheter samt tillgång till verktyg. En kompetent aktör kan sedan anlitas för ändringar inom dessa förutsättningar.
 
-Exempel A har lägre initial kostnad i scenariot. Exempel B kostar mer, bland annat för projektering, programmering, dokumentation och verifiering. Detta är ett antagande i exemplet, inte en generell prisregel.
+Anta att beställaren i detta exempel får ett lägre investeringspris för A än för B. Skillnaden kan bland annat bero på omfattningen av projektering, programmering, dokumentation och verifiering. Det är ett scenarioantagande, inte ett belagt prisförhållande eller en generell regel.
 
 ### Utforska
 
@@ -192,22 +192,13 @@ Efter att de båda lösningarna har presenterats, fråga vilken händelse deltag
 
 Visa vid behov en tidslinje med separata horisontella rader för mekanik, styrutrustning, program och IT/OT-plattform. Fiktiva exempel över 30 år: mekanik kvar hela perioden; styrutrustning förnyas år 15; program bearbetas år 8, 15 och 23; IT/OT-plattform förnyas år 6, 12, 18 och 24. Markera varje händelse tydligt, utan att antyda att programändring betyder att all programvara byts. Textalternativ: samma funktion kan bestå även om delar underhålls, ändras eller förnyas vid olika tidpunkter; fungerande mekanik kan behållas om det är tekniskt lämpligt. Intervallen är påhittade, inte rekommenderade livslängder eller supportperioder. Tidslinjen är en separat illustration, inte kostnadsmodellens faktiska utbytesplan.
 
-### Kostnadsexempel – två möjliga livscykler
+### Ekonomiskt perspektiv
 
-Visa först investeringsskillnaden (100 respektive 180 kostnadsenheter). Fråga sedan deltagaren vad som kan påverka jämförelsen över tid. Ingen lösning utses till vinnare före resonemanget.
+Exempel B kan kräva en högre initial investering för projektering, programmering, dokumentation och verifiering. Under förvaltningen kan större rådighet underlätta anpassningar, konkurrensutsättning och delutbyten, men kan också innebära större kostnader för egen kompetens, verktyg och programförvaltning. Exempel A kan vara kostnadseffektivt när produktens funktioner, support och förändringsmöjligheter möter behoven.
 
-Visa därefter två linjediagram med samma skala: ackumulerad kostnad (kostnadsenheter, 0–550) på y-axeln och år efter installation (0–25) på x-axeln. Använd två tydligt åtskilda, likvärdiga neutrala färger, konsekvent för respektive lösning i båda graferna, och tydliga linjeetiketter. Använd inte grönt/rött för att värdera lösningarna. Visa ett diagram i taget med kort förklaring, eller låt deltagaren växla mellan scenarier utan förvalt svarsalternativ. Om diagram saknas fungerar tabellen lika bra. Använd exakt följande påhittade data; inga marknadspriser, statistiska prognoser eller verkliga LCC-resultat.
+Visa vid behov den kvalitativa kedjan: investering → drift och underhåll → förändringar → förnyelse. Fråga vilka kostnader och risker beställaren behöver undersöka i de olika faserna. Utgå från samma funktion och analysperiod. Livscykelkostnaden kan bli högre eller lägre för båda lösningarna beroende på faktiska förutsättningar.
 
-| År | Begränsad förändring – A | Begränsad förändring – B | Återkommande förändring – A | Återkommande förändring – B |
-| --- | ---: | ---: | ---: | ---: |
-| 0 | 100 | 180 | 100 | 180 |
-| 5 | 125 | 205 | 170 | 220 |
-| 10 | 150 | 230 | 280 | 270 |
-| 15 | 175 | 255 | 355 | 310 |
-| 20 | 200 | 280 | 430 | 350 |
-| 25 | 225 | 305 | 505 | 390 |
-
-Modell: ackumulerad kostnad = investering + 5 kostnadsenheter per år för vardera lösningen + summa av hypotetiska extra förändringskostnader. Vid begränsad förändring är extra förändringskostnader noll för båda. Vid återkommande förändring tillkommer A/B vid år 5: 45/15, år 10: 85/25, år 15, 20 och 25: 50/15 per tillfälle. Tabellen visar läget efter respektive tillfälle; mellanliggande linjer är endast visuella förbindelser, inte faktiska betalningstidpunkter. I modellen passerar B under A vid förändringen år 10 (ingen universell ekonomisk brytpunkt). I det andra scenariot förblir A billigare. Visa som frivilligt känslighetsexempel i text: om B i det återkommande scenariot dessutom behöver 5 extra kostnadsenheter per år för egen kompetens, verktyg och programförvaltning, blir B efter 25 år 390 + 25 × 5 = 515 jämfört med A:s 505. B kan alltså vara dyrare även när förändringar återkommer. Kostnadsskillnaderna är valda antaganden och ska inte ses som typiska för kategorierna. Verkliga kalkyler måste jämföra samma funktion, analysperiod, risk och relevanta kostnader, inklusive energi, service, licenser, kompetens, reservdelar, förändringar, avbrott, migration och avveckling samt vid behov nuvärde. Modellen förenklar dessa och är inte en fullständig LCC-kalkyl.
+Det saknas jämförbara ekonomiska data i kursunderlaget. Skapa därför inte numeriska kostnadsexempel, kostnadskurvor, återbetalningstider eller ekonomiska brytpunkter för dessa lösningar. Kursens syfte är att förstå värdet av kravställningsfrihet och teknisk rådighet, inte att visa ekonomisk lönsamhet.
 
 ### Tillämpning och återkoppling
 
