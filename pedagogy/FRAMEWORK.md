@@ -1,0 +1,16 @@
+# Pedagogiskt ramverk
+
+Discovery-learning 0.2.0, utkast. Gemensam grund för VVS, EL, ledning, beställare, projektledare, förvaltare och IT/OT. Kursen består av åtta moduler. Ingen praktisk behörighet eller säkerhetskompetens bedöms. Rollanpassning sker genom exempel och frågor, inte olika faktagrunder.
+
+| Mål | Modul | Föregående begrepp | Vanlig sammanblandning | Senare återkallning | Belägg |
+| --- | --- | --- | --- | --- | --- |
+| L01 | K01 | Inga | FA = skärm eller fabrikat | K05 | Förklara verksamhetsnytta |
+| L02 | K02 | L01 | Styrning = reglering | K03/K05 | Förklara återkoppling |
+| L03 | K03 | L02 | BMS = lokal reglering | K04/K08 | Rita eller beskriv nivåerna |
+| L04 | K04 | L03 | Integration = all styrning | K07/K08 | Identifiera gränssnitt |
+| L05 | K05 | L01/L02/L03 | Energioptimering = sänkt funktion | K08 | Resonera om avvägning |
+| L06 | K06 | L04 | Standard = lagkrav | K08 | Beskriva verifierbart krav |
+| L07 | K07 | L03/L04/L06 | Öppet protokoll = rådighet | K08 | Skilja egenskaper |
+| L08 | K08 | L01–L07 | Val = bevis på förståelse | Nytt scenario | Självständig tillämpning |
+
+K02: slinga med återkoppling, annars textkedja. K03: nivådiagram, annars numrerade nivåer. K04/K07: jämförelse i tabell eller text. Övriga: kort berättelse och samtal. Inga dekorationskrav. All information kan återges i text. Ett val är igenkänning; självständig förklaring är återkallning; nytt problem är överföring. Deltagaren kan fortsätta utan obligatorisk quiz. Ingen långtidsretention hävdas utan test.
