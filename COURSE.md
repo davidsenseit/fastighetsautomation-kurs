@@ -41,14 +41,14 @@ I Eken har ett rum en temperaturgivare och ett vattenburet värmesystem med styr
 
 ### Utforska
 
-Vilken information saknas mest för att bedöma om systemet kan anpassa värmen?
-A. Det uppmätta värdet och önskat värde.
-B. Vilket fabrikat skärmen har.
-C. Färgen på ventilens kåpa.
+Vilken jämförelse visar temperaturavvikelsen i rummet?
+A. Uppmätt rumstemperatur jämfört med önskad rumstemperatur.
+B. Aktuell tid jämfört med byggnadens öppettid.
+C. Ventilens nuvarande position jämfört med dess maximala öppning.
 
 ### Handledarstöd
 
-A är relevant: ärvärde 19 °C, börvärde 21 °C, avvikelse 21 − 19 = 2 °C. B och C avgör inte själva reglerbehovet. Regulatorn använder avvikelsen och sin reglerstrategi för att beräkna en styrsignal; ett ställdon påverkar ventilen, som påverkar värmetillförseln. Exakt ventilposition kan inte härledas från temperaturavvikelsen ensam. Ny mätning återkopplas. Detta är reglering. Styrning kan också ske utan återkoppling, till exempel en schemalagd start. Övervakning visar eller registrerar tillstånd; den behöver inte påverka processen.
+A är relevant: ärvärde 19 °C, börvärde 21 °C, avvikelse 21 − 19 = 2 °C. B kan ge information om när lokalen används och C om ställdonets läge, men ingen av dem visar temperaturavvikelsen. Regulatorn använder avvikelsen och sin reglerstrategi för att beräkna en styrsignal; ett ställdon påverkar ventilen, som påverkar värmetillförseln. Exakt ventilposition kan inte härledas från temperaturavvikelsen ensam. Ny mätning återkopplas. Detta är reglering. Styrning kan också ske utan återkoppling, till exempel en schemalagd start. Övervakning visar eller registrerar tillstånd; den behöver inte påverka processen.
 
 Visualisering (eller textalternativ): Börvärde + ärvärde → regulator → ställdon → fysisk process → givare → ärvärde till regulator. Beskriv slingan i ord även om diagram används.
 
@@ -90,7 +90,7 @@ C. Kombination där egen styrning och externa funktioner samordnas.
 
 ### Handledarstöd
 
-A kan ge mer direkt kontroll över program och fältgränssnitt, men bara om åtkomst och leverans faktiskt säkrats. B kan ge en sammanhållen leverantörslösning och fungersam integration, men programåtkomst, funktion och dokumentation behöver klarläggas. C är möjlig; gränser, signalägare och prioritet måste då beskrivas tydligt. Ingen väg är generellt rätt. Samordna signalriktning, ansvar, informationsinnehåll, funktion vid fel och verifiering.
+A kan ge mer direkt kontroll över program och fältgränssnitt, men bara om åtkomst och leverans faktiskt säkrats. B kan ge en sammanhållen leverantörslösning och fungerande integration, men programåtkomst, funktion och dokumentation behöver klarläggas. C är möjlig; gränser, signalägare och prioritet måste då beskrivas tydligt. Ingen väg är generellt rätt. Samordna signalriktning, ansvar, informationsinnehåll, funktion vid fel och verifiering.
 
 Vid gränssnitt mot brand- eller andra säkerhetsfunktioner gäller den projektspecifika säkerhetsprojekteringen. Kursen ger inga anvisningar för att ändra dessa funktioner.
 
