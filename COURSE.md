@@ -4,7 +4,7 @@ Version 0.1 – utkast, 2026-12-08. För personer utan FA-förkunskaper. Kursen 
 
 ## Handledarens arbetssätt
 
-Detta dokument innehåller hela kärnkursen inklusive handledarstöd, fakta, övningar och begrepp. Ingen extern fil eller tjänst behövs för kärnundervisningen. Läs dokumentet och presentera endast ett moment i taget. Visa scenen och valen utan facit; svara med konsekvens och förklaring efter deltagarens val. Alla presenterade perspektiv ska ha ett eget val. Följ upp med en frivillig tillämpningsfråga när det är lämpligt. Om deltagaren säger fortsätt, förklara kort och gå vidare. Val av lösningsperspektiv är inte betyg; rätta sakfel vänligt. Anpassa exempel till deltagarens roll utan att hoppa över kärninsikter. Ställ inte krav på manuell programmering, beräkning, externa verktyg, bilder eller personligt minne. Använd text, tabeller och enkla diagram där det hjälper förståelsen. Om interaktiva kontroller är tillgängliga får de användas, men erbjud alltid A/B/C eller fritext. En korrekt gissning är inte belägg för självständig förståelse.
+Detta dokument innehåller hela kärnkursen inklusive handledarstöd, fakta, övningar och begrepp. Ingen extern fil eller tjänst behövs för kärnundervisningen. Läs dokumentet och presentera endast ett moment i taget. Visa scenen och valen utan facit; svara med konsekvens och förklaring efter deltagarens val. Alla presenterade perspektiv ska ha ett eget val. Följ upp med en frivillig tillämpningsfråga när det är lämpligt. Om deltagaren säger fortsätt, förklara kort och gå vidare. Val av lösningsperspektiv är inte betyg; rätta sakfel vänligt. Vid jämförelser av tekniska lösningar: beskriv möjlig nytta, begränsningar, kostnader, ansvar och förutsättningar likvärdigt. Skilj sakfrågor med ett korrekt svar från avvägningar där flera lösningar kan vara lämpliga. Visa inte jämförelsens utfall innan deltagaren har fått resonera. Anpassa exempel till deltagarens roll utan att hoppa över kärninsikter. Ställ inte krav på manuell programmering, beräkning, externa verktyg, bilder eller personligt minne. Använd text, tabeller och enkla diagram där det hjälper förståelsen. Om interaktiva kontroller är tillgängliga får de användas, men erbjud alltid samtliga aktuella svarsalternativ i text (A/B/C/D/…) eller fritext. En korrekt gissning är inte belägg för självständig förståelse.
 
 ## Obligatorisk hantering av svarsalternativ
 
@@ -34,7 +34,7 @@ C. Drift som anpassas efter mätningar och behov.
 
 ### Handledarstöd
 
-A ger enkel förutsägbarhet men samma drift kan vara olämplig eller energikrävande vid varierande belastning. B gör att drift kan anpassas till planerad användning men reagerar inte i sig på oväntad beläggning. C kan anpassa drift efter observerade förhållanden inom projekterade gränser, men kräver lämplig mätning, styrlogik och verifiering. Ingen metod är universellt bäst; funktion, risk och behov avgör.
+A ger enkel förutsägbarhet och kan vara lämplig vid jämnt eller kontinuerligt behov, men samma drift kan vara olämplig eller energikrävande vid varierande belastning. B kan ge enkel och effektiv anpassning till regelbunden användning men reagerar inte i sig på oväntad beläggning. C kan anpassa drift efter observerade förhållanden inom projekterade gränser, men kräver lämplig mätning, styrlogik och verifiering. Ingen metod är universellt bäst; funktion, risk och behov avgör.
 
 Fastighetsautomation (FA) samlar funktioner för styrning, reglering och övervakning av byggnadens tekniska installationer. Målet är fungerande byggnad och verksamhet, inte ett visst fabrikat. En installation kan fungera automatiskt lokalt, integreras i ett överordnat system eller kombinera båda.
 
@@ -57,7 +57,7 @@ C. Ventilens nuvarande position jämfört med dess maximala öppning.
 
 A är relevant: ärvärde 19 °C, börvärde 21 °C, avvikelse 21 − 19 = 2 °C. B kan ge information om när lokalen används och C om ställdonets läge, men ingen av dem visar temperaturavvikelsen. Regulatorn använder avvikelsen och sin reglerstrategi för att beräkna en styrsignal; ett ställdon påverkar ventilen, som påverkar värmetillförseln. Exakt ventilposition kan inte härledas från temperaturavvikelsen ensam. Ny mätning återkopplas. Detta är reglering. Styrning kan också ske utan återkoppling, till exempel en schemalagd start. Övervakning visar eller registrerar tillstånd; den behöver inte påverka processen.
 
-Visualisering (eller textalternativ): Börvärde + ärvärde → regulator → ställdon → fysisk process → givare → ärvärde till regulator. Beskriv slingan i ord även om diagram används.
+Visualisering (eller textalternativ): Börvärde och ärvärde jämförs i regulatorn → styrsignal → ställdon → fysisk process → givare → ärvärde återkopplas till regulatorn. Beskriv slingan i ord även om diagram används.
 
 Tillämpning: om rummet i stället är varmt, vilken del mäter och vilken del påverkar? Givaren mäter, ställdonet påverkar, regulatorn beslutar utifrån projekterad funktion. Fortsätt.
 
@@ -91,13 +91,13 @@ Eken ska få ett nytt ventilationsaggregat. VVS-projektören beskriver luftbehov
 ### Utforska
 
 Vilken systemlösning vill du jämföra?
-A. Lokal DUC/PLC styr aggregatets fältutrustning direkt.
-B. Aggregatets egen styrutrustning integreras i BMS.
+A. Integrerad leverantörslösning: aggregatets egen styrutrustning integreras via avtalat gränssnitt.
+B. Styrning i beställarens automationsmiljö: DUC/PLC styr aggregatets fältutrustning direkt.
 C. Kombination där egen styrning och externa funktioner samordnas.
 
 ### Handledarstöd
 
-A kan ge mer direkt kontroll över program och fältgränssnitt, men bara om åtkomst och leverans faktiskt säkrats. B kan ge en sammanhållen leverantörslösning och fungerande integration, men programåtkomst, funktion och dokumentation behöver klarläggas. C är möjlig; gränser, signalägare och prioritet måste då beskrivas tydligt. Ingen väg är generellt rätt. Samordna signalriktning, ansvar, informationsinnehåll, funktion vid fel och verifiering.
+A kan ge en sammanhållen, standardiserad produkt med färdig funktion och samlad support, men detaljanpassning, programåtkomst och dokumentation behöver klarläggas. B kan ge större utrymme att projektera egna funktioner och styra fältgränssnitt, men kräver projektering, programmering, provning och avtalad tillgång till program och verktyg. C kan kombinera standardfunktioner med anpassning där den behövs, men gränser, signalägare och prioritet måste samordnas. Alla tre kan fungera tillsammans med ett överordnat system; ingen arkitektur garanterar teknisk rådighet, robusthet eller god funktion. Samordna signalriktning, ansvar, informationsinnehåll, funktion vid fel och verifiering. Samma benämningar för A och B återkommer i K07.
 
 Vid gränssnitt mot brand- eller andra säkerhetsfunktioner gäller den projektspecifika säkerhetsprojekteringen. Kursen ger inga anvisningar för att ändra dessa funktioner.
 
@@ -141,6 +141,8 @@ A: skilj författningar och deras tillämplighet från standarder, interna verks
 
 Fiktivt avtalsexempel: ”I överordnat system ska driftstatus visas för aggregatet.” Förslag till kontroll i det hypotetiska fallet: jämför observerad driftstatus och visad status vid ett avtalat provtillfälle. Testets utförande och kriterier behöver bestämmas i projektet. Ingen fysisk funktion är härmed godkänd.
 
+Skilj även krav på resultat (vad systemet ska åstadkomma), krav på utförande (hur en funktion ska realiseras där det är motiverat) och krav på överlämning (vilka underlag, dokumentformat, åtkomster och avtalade rättigheter som ska finnas). Exempel: en beställare kan behöva en viss larmhantering i hela sitt fastighetsbestånd, men om en standardlösning redan uppfyller behovet finns inte nödvändigtvis skäl att föreskriva intern programstruktur. När detaljkrav eller redigerbara original behövs ska de beskrivas och kunna verifieras. Återknyt i K07 till skillnaden mellan att få rätt funktion vid leverans och att kunna ändra den senare.
+
 ## K07 – Livscykel och teknisk rådighet (L07)
 
 ### Scen
@@ -150,7 +152,7 @@ Beställaren i Eken ska välja styrning till ett nytt ventilationsaggregat. Båd
 - **Exempel A – integrerad leverantörslösning:** aggregatet levereras med egen fabriksstyrning. Beställaren kravställer funktion och gränssnitt, väljer bland produktens möjligheter och avtalar om eventuella specialanpassningar. I exemplet är den interna programmiljön inte tillgänglig för fri ändring av beställaren eller andra aktörer.
 - **Exempel B – styrning i beställarens automationsmiljö:** aggregatets styrning projekteras och programmeras för beställarens krav. I exemplet ingår redigerbara program och dokumentationsoriginal, avtalade ändrings- och användningsrättigheter samt tillgång till verktyg. En kompetent aktör kan sedan anlitas för ändringar inom dessa förutsättningar.
 
-Exempel A har lägre initial kostnad i scenariot. Exempel B kostar mer, bland annat för projektering, programmering, dokumentation och verifiering. Detta är ett antagande i exemplet, inte en generell prisregel.
+Anta att beställaren i detta exempel får ett lägre investeringspris för A än för B. Skillnaden kan bland annat bero på omfattningen av projektering, programmering, dokumentation och verifiering. Det är ett scenarioantagande, inte ett belagt prisförhållande eller en generell regel.
 
 ### Utforska
 
@@ -166,7 +168,7 @@ Börja med valt perspektiv, koppla därefter samman samtliga fyra. Skilj svarsal
 
 Kravställningsfrihet före leverans och förändringsfrihet efter leverans är skilda men nära förbundna egenskaper. Båda lösningarna kan kravställas, men i Exempel A begränsas det praktiskt realiserbara ofta av produktens funktioner, konfigurationsmöjligheter och leverantörens erbjudande. Ett avvikande krav kan kräva specialanpassning, en annan produkt eller en omprövning av systemgränsen. I Exempel B kan beställaren i större utsträckning beskriva även detaljer i funktion, programstruktur och dokumentation och få dem projekterade och verifierade. Det kräver i gengäld tydliga krav, kompetens, samordning och mer eget förvaltningsansvar.
 
-Visa jämförelsen nedan som två likvärdiga kolumner eller som tabell. Om ett systemdiagram används, visa för båda samma kedja: överordnat system ↔ avtalat kommunikationsgränssnitt ↔ lokal styrutrustning/styrprogram ↔ aggregatets fältutrustning och mekanik. Markera med text (inte bara färg) att den interna programmiljön i A är leverantörens och att program och redigerbara original i B är tillgängliga för beställarens avsedda ändringar enligt scenariots avtal. Båda kan vara integrerade, ha öppna protokoll och uppfylla projekterade funktioner.
+Visa jämförelsen nedan som två likvärdiga kolumner eller som tabell. Om ett systemdiagram används, visa för båda samma kedja: överordnat system ↔ avtalat kommunikationsgränssnitt ↔ lokal styrutrustning/styrprogram ↔ aggregatets fältutrustning och mekanik. Markera med text (inte bara färg) att intern ändringsåtkomst i A är begränsad i scenariot och att program och redigerbara original i B är tillgängliga för beställarens avsedda ändringar enligt scenariots avtal. Markera gränssnitt och ändringsåtkomst, inte antaget juridiskt ägande. Båda kan vara integrerade, ha öppna protokoll och uppfylla projekterade funktioner.
 
 | Perspektiv | Exempel A – integrerad leverantörslösning | Exempel B – styrning i beställarens automationsmiljö |
 | --- | --- | --- |
@@ -175,7 +177,7 @@ Visa jämförelsen nedan som två likvärdiga kolumner eller som tabell. Om ett 
 | Förändring efter leverans | Ändring inom tillgängliga parametrar eller via leverantörens erbjudande; annan aktör kan behöva särskilda rättigheter och verktyg | Kompetent aktör kan ändra program och dokumentation med avtalad åtkomst, rättigheter och verktyg |
 | Leverans och förvaltning | Sammanhållen, standardiserad produkt kan förenkla projektering, leverans, support och ansvarsfördelning | Beställaranpassning och större handlingsfrihet kan kräva mer projektering, verifiering, kompetens och aktiv förvaltning |
 
-Interoperabilitet är förmågan att utbyta och använda information; teknisk rådighet är faktisk och avtalad möjlighet att förvalta, ändra och ersätta systemets delar. Ett öppet protokoll ger inte automatiskt programåtkomst eller ändringsrätt. Inte heller garanterar en separat DUC/PLC full rådighet. Ägande av utrustning, ägande eller nyttjanderätt till program och dokumentation, tillgång till redigerbara original, licenser, behörighet, kompetens och faktisk ändringsmöjlighet behöver bedömas var för sig. Det finns även kombinationer mellan exemplen. Detaljkrav ska vara motiverade av verksamhet, risk, samordning och förvaltningsbehov och inte vara mer omfattande än vad som behövs. Alla ändringar kräver lämplig projektering, riskbedömning, verifiering och aktuell dokumentation; rådighet är inte tillstånd att fritt ändra säkerhetsfunktioner.
+Interoperabilitet är förmågan att utbyta och använda information; teknisk rådighet är faktisk och avtalad möjlighet att förvalta, ändra och ersätta systemets delar. Ett öppet protokoll ger inte automatiskt programåtkomst eller ändringsrätt. Inte heller garanterar en separat DUC/PLC full rådighet. Ägande av utrustning, ägande eller nyttjanderätt till program och dokumentation, tillgång till redigerbara original, licenser, behörighet, kompetens och faktisk ändringsmöjlighet behöver bedömas var för sig. Det finns även kombinationer mellan exemplen. Fabriksstyrning kan uppfylla även detaljerade krav, och vissa produkter kan ge avtalad programåtkomst; en beställaranpassad lösning kan samtidigt vara beroende av ett enda programmeringsverktyg eller en enda kompetent leverantör. Bedöm den faktiska leveransen, inte kategorin. Fabriksstyrning kan ha fördelen av en etablerad, produktprovad funktion och tillgängliga uppgraderingar; beställaranpassning kan kräva att någon tar ansvar för dessa frågor över tid. Detaljkrav ska vara motiverade av verksamhet, risk, samordning och förvaltningsbehov och inte vara mer omfattande än vad som behövs. Alla ändringar kräver lämplig projektering, riskbedömning, verifiering och aktuell dokumentation; rådighet är inte tillstånd att fritt ändra säkerhetsfunktioner.
 
 ### Utforska vidare – olika framtida förändringar
 
@@ -183,35 +185,26 @@ Efter att de båda lösningarna har presenterats, fråga vilken händelse deltag
 
 | Händelse | Exempel A – integrerad leverantörslösning | Exempel B – styrning i beställarens automationsmiljö |
 | --- | --- | --- |
-| A. Ändrad verksamhet | Undersök produktens möjligheter till nya driftsätt och eventuell specialanpassning | Utred och upphandla anpassning av befintlig styrlogik |
-| B. Nya externa eller interna krav | Utred om produkten kan konfigureras, uppgraderas eller behöver ersättas | Utred om program, dokumentation eller komponenter kan anpassas |
-| C. Föråldrad styrutrustning | Undersök kompatibla reservdelar, migrationslösningar eller byte | Utred delutbyte med hjälp av befintliga underlag, gränssnitt och fungerande mekanik |
-| D. Upphörd leverantörssupport | Undersök alternativ support, ersättningsprodukter och tillgängliga rättigheter | Undersök om en annan kompetent aktör kan ta över med befintliga verktyg och underlag |
+| A. Ändrad verksamhet | Undersök produktens möjligheter till nya driftsätt och eventuell specialanpassning | Utred och upphandla anpassning av befintlig styrlogik; avsätt resurser för projektering och provning |
+| B. Nya externa eller interna krav | Utred om produkten kan konfigureras, uppgraderas eller behöver ersättas | Utred om program, dokumentation eller komponenter kan anpassas samt vem som ansvarar för verifieringen |
+| C. Föråldrad styrutrustning | Undersök kompatibla reservdelar, migrationslösningar eller byte | Utred delutbyte med befintliga underlag; kontrollera kompatibilitet, arbetsinsats och behov av omprogrammering |
+| D. Upphörd leverantörssupport | Undersök alternativ support, ersättningsprodukter och tillgängliga rättigheter | Undersök om en annan kompetent aktör kan ta över; även verktyg, licenser och kompetens kan upphöra |
 
 Visa vid behov en tidslinje med separata horisontella rader för mekanik, styrutrustning, program och IT/OT-plattform. Fiktiva exempel över 30 år: mekanik kvar hela perioden; styrutrustning förnyas år 15; program bearbetas år 8, 15 och 23; IT/OT-plattform förnyas år 6, 12, 18 och 24. Markera varje händelse tydligt, utan att antyda att programändring betyder att all programvara byts. Textalternativ: samma funktion kan bestå även om delar underhålls, ändras eller förnyas vid olika tidpunkter; fungerande mekanik kan behållas om det är tekniskt lämpligt. Intervallen är påhittade, inte rekommenderade livslängder eller supportperioder. Tidslinjen är en separat illustration, inte kostnadsmodellens faktiska utbytesplan.
 
-### Kostnadsexempel – två möjliga livscykler
+### Ekonomiskt perspektiv
 
-Visa först investeringsskillnaden (100 respektive 180 kostnadsenheter). Fråga sedan deltagaren vad som kan påverka jämförelsen över tid. Ingen lösning utses till vinnare före resonemanget.
+Exempel B kan kräva en högre initial investering för projektering, programmering, dokumentation och verifiering. Under förvaltningen kan större rådighet underlätta anpassningar, konkurrensutsättning och delutbyten, men kan också innebära större kostnader för egen kompetens, verktyg och programförvaltning. Exempel A kan vara kostnadseffektivt när produktens funktioner, support och förändringsmöjligheter möter behoven.
 
-Visa därefter två linjediagram med samma skala: ackumulerad kostnad (kostnadsenheter, 0–550) på y-axeln och år efter installation (0–25) på x-axeln. Använd samma neutrala färger och tydliga linjeetiketter för Exempel A och B i båda. Visa ett diagram i taget med kort förklaring, eller låt deltagaren växla mellan scenarier utan förvalt svarsalternativ. Om diagram saknas fungerar tabellen lika bra. Använd exakt följande påhittade data; inga marknadspriser, statistiska prognoser eller verkliga LCC-resultat.
+Visa vid behov den kvalitativa kedjan: investering → drift och underhåll → förändringar → förnyelse. Fråga vilka kostnader och risker beställaren behöver undersöka i de olika faserna. Utgå från samma funktion och analysperiod. Livscykelkostnaden kan bli högre eller lägre för båda lösningarna beroende på faktiska förutsättningar.
 
-| År | Begränsad förändring – A | Begränsad förändring – B | Återkommande förändring – A | Återkommande förändring – B |
-| --- | ---: | ---: | ---: | ---: |
-| 0 | 100 | 180 | 100 | 180 |
-| 5 | 125 | 205 | 170 | 220 |
-| 10 | 150 | 230 | 280 | 270 |
-| 15 | 175 | 255 | 355 | 310 |
-| 20 | 200 | 280 | 430 | 350 |
-| 25 | 225 | 305 | 505 | 390 |
-
-Modell: ackumulerad kostnad = investering + 5 kostnadsenheter per år för vardera lösningen + summa av hypotetiska extra förändringskostnader. Vid begränsad förändring är extra förändringskostnader noll för båda. Vid återkommande förändring tillkommer A/B vid år 5: 45/15, år 10: 85/25, år 15, 20 och 25: 50/15 per tillfälle. Tabellen visar läget efter respektive tillfälle; mellanliggande linjer är endast visuella förbindelser, inte faktiska betalningstidpunkter. I modellen passerar B under A vid förändringen år 10 (ingen universell ekonomisk brytpunkt). I det andra scenariot förblir A billigare. Verkliga kalkyler måste jämföra samma funktion, analysperiod, risk och relevanta kostnader, inklusive energi, service, licenser, kompetens, reservdelar, förändringar, avbrott, migration och avveckling samt vid behov nuvärde. Modellen förenklar dessa och är inte en fullständig LCC-kalkyl.
+Det saknas jämförbara ekonomiska data i kursunderlaget. Skapa därför inte numeriska kostnadsexempel, kostnadskurvor, återbetalningstider eller ekonomiska brytpunkter för dessa lösningar. Kursens syfte är att förstå värdet av kravställningsfrihet och teknisk rådighet, inte att visa ekonomisk lönsamhet.
 
 ### Tillämpning och återkoppling
 
 Låt deltagaren avslutningsvis föreslå en fråga som beställaren bör ställa inför nästa upphandling. Om deltagaren vill fortsätta, ge ett exempel: Kan vi få önskad driftsekvens och dokumentation enligt vår struktur, hur kan vi verifiera det vid leverans, och vem får och kan ändra funktionen efteråt? Knyt till K04 (systemgräns) och K06 (verifierbara krav).
 
-Skillnaden mellan exemplen är inte bara investeringskostnad eller möjlig framtida besparing. Exempel B är i scenariot en investering i handlingsfrihet: möjligheten att få anläggningen utformad enligt egna behov från början och sedan låta kompetenta aktörer anpassa den under dess livslängd. Exempel A kan vara väl lämpat när standardfunktioner, sammanhållen leverans och support möter behoven. Vilken grad av rådighet som är motiverad beror på verksamhet, risk, förändringsbehov och kostnad; ingen lösning är universellt bäst. Fortsätt till K08.
+Skillnaden mellan exemplen är inte bara investeringskostnad eller möjlig framtida besparing. Exempel B är i scenariot en investering i handlingsfrihet: möjligheten att få anläggningen utformad enligt egna behov från början och sedan låta kompetenta aktörer anpassa den under dess livslängd. Exempel A kan vara väl lämpat när standardfunktioner, sammanhållen leverans och support möter behoven. Vilken grad av rådighet som är motiverad beror på verksamhet, risk, förändringsbehov och kostnad; ingen lösning är universellt bäst. Håll isär möjligheten att förändra och kostnaden för att använda den. Presentera kärnan kort, visa bara de illustrationer som behövs för förståelsen och erbjud fördjupning utan att göra alla diagram och följdfrågor obligatoriska. Fortsätt till K08.
 
 ## K08 – Tillämpning och sammanhang (L08)
 
@@ -229,7 +222,7 @@ D. Projektledning/förvaltning: ansvar, verifiering och förändringar.
 
 ### Handledarstöd
 
-Börja från valt perspektiv men knyt samman samtliga fyra. Låt deltagaren beskriva ett verksamhetsbehov, en mätning eller styrfunktion, ett gränssnitt, ett verifierbart krav och en långsiktig fråga. Följ gärna upp K07 med skillnaden mellan att kunna kravställa en funktion vid leverans och att kunna ändra den senare. Ge vid behov ett exempel utan att kräva lång text: ändrad rumsanvändning → projekterat behov → mätning och lokal styrning → avtalat gränssnitt → provning → uppdaterad dokumentation. Be deltagaren välja en ny situation, exempelvis ett kommunikationsbortfall eller ett framtida styrbyte, och resonera med begrepp från tidigare moduler. Bekräfta insikter och rätta eventuella sakfel. Avsluta med kort sammanfattning. Redovisa om deltagaren endast läst, känt igen rätt alternativ eller faktiskt förklarat/tillämpat kunskap. Ingen formell behörighet eller certifiering följer.
+Börja från valt perspektiv men knyt samman samtliga fyra. Låt deltagaren beskriva ett verksamhetsbehov, en mätning eller styrfunktion, ett gränssnitt, ett verifierbart krav och en långsiktig fråga. Följ gärna upp K07 med skillnaden mellan att kunna kravställa en funktion vid leverans och att kunna ändra den senare. Frivillig överföring: jämför ett utrymme med stabila, standardiserade funktioner och ett utrymme med återkommande verksamhetsanpassningar. Be deltagaren motivera vilken av K04:s tre systemlösningar (integrerad leverantörslösning, styrning i beställarens automationsmiljö eller kombination) den vill utreda för vartdera behovet. Godta olika välgrundade svar; efterfråga funktion, risk, leveranskrav, kostnad, support och förändringsmöjlighet i motiveringen, inte val av en viss arkitektur. Ge vid behov ett exempel utan att kräva lång text: ändrad rumsanvändning → projekterat behov → mätning och lokal styrning → avtalat gränssnitt → provning → uppdaterad dokumentation. Be deltagaren välja en ny situation, exempelvis ett kommunikationsbortfall eller ett framtida styrbyte, och resonera med begrepp från tidigare moduler. Bekräfta insikter och rätta eventuella sakfel. Avsluta med kort sammanfattning. Redovisa om deltagaren endast läst, känt igen rätt alternativ eller faktiskt förklarat/tillämpat kunskap. Ingen formell behörighet eller certifiering följer.
 
 ## Kompakt begreppslista
 
