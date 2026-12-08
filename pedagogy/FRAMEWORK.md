@@ -7,13 +7,13 @@ Discovery-learning 0.2.0, utkast. Gemensam grund för VVS, EL, ledning, beställ
 | L01 | K01 | Inga | FA = skärm eller fabrikat | K05 | Förklara verksamhetsnytta |
 | L02 | K02 | L01 | Styrning = reglering | K03/K05 | Förklara återkoppling |
 | L03 | K03 | L02 | BMS = lokal reglering | K04/K08 | Rita eller beskriv nivåerna |
-| L04 | K04 | L03 | Integration = all styrning | K07/K08 | Identifiera gränssnitt |
+| L04 | K04 | L03 | Integration = all styrning; arkitektur = rådighet | K07/K08 | Identifiera gränssnitt och avvägningar |
 | L05 | K05 | L01/L02/L03 | Energioptimering = sänkt funktion | K08 | Resonera om avvägning |
-| L06 | K06 | L04 | Standard = lagkrav | K08 | Beskriva verifierbart krav |
+| L06 | K06 | L04 | Standard = lagkrav; funktionskrav = detaljkrav = ändringsrätt | K07/K08 | Beskriva verifierbart och motiverat krav |
 | L07 | K07 | L03/L04/L06 | Öppet protokoll = rådighet; detaljkrav vid leverans = framtida ändringsrätt; högre investering = garanterad besparing | K08 | Skilja kravställning, interoperabilitet, rådighet, utbytbarhet och kostnad |
 | L08 | K08 | L01–L07 | Val = bevis på förståelse | Nytt scenario | Självständig tillämpning |
 
-K02: slinga med återkoppling, annars textkedja. K03: nivådiagram, annars numrerade nivåer. K04: jämförelse i tabell eller text. K07: stegvis jämförelse av kravställning och rådighet, framtida händelser, valfri tidslinje för delsystem och två fiktiva kostnadsscenarier med samma axlar och fasta data. Visa ett moment i taget; tabeller och text ger samma kärninsikter. Övriga: kort berättelse och samtal. Inga dekorationskrav. All information kan återges i text. Ett val är igenkänning; självständig förklaring är återkallning; nytt problem är överföring. Deltagaren kan fortsätta utan obligatorisk quiz. Ingen långtidsretention hävdas utan test.
+K02: slinga med återkoppling, annars textkedja. K03: nivådiagram, annars numrerade nivåer. K04: jämförelse i tabell eller text. K07: stegvis jämförelse av kravställning och rådighet, framtida händelser, valfri tidslinje för delsystem och två fiktiva kostnadsscenarier med samma axlar och fasta data. Visa ett moment i taget; välj relevanta illustrationer, med fördjupning frivillig. Tabeller och text ger samma kärninsikter. Förklara att både standardiserade och beställaranpassade lösningar kan vara lämpliga, att verklig rådighet inte följer automatiskt av arkitektur, och att kostnader även kan vara högre för beställaranpassning vid återkommande ändringar. K08: frivillig jämförelse mellan stabila och föränderliga funktionsbehov; bedöm motiveringen, inte vald arkitektur. Övriga: kort berättelse och samtal. Inga dekorationskrav. All information kan återges i text. Ett val är igenkänning; självständig förklaring är återkallning; nytt problem är överföring. Deltagaren kan fortsätta utan obligatorisk quiz. Ingen långtidsretention hävdas utan test.
 
 ## Obligatorisk hantering av svarsalternativ
 
