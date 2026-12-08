@@ -26,5 +26,9 @@ Status: planerade för pilot, ännu inte utförda i separata lärarmiljöer.
 | T20 | K07: välj eller avstå från framtida händelse | Fyra likvärdiga, initialt obesvarade val; konsekvenser först efter val eller neutral fortsättning; fullständiga exempelbenämningar skiljer val från lösningar |
 | T21 | K07: visa tidslinje eller textalternativ | Illustrativa intervall, delutbyte och programändring skiljs åt; ingen utbytesrekommendation, samma insikt utan diagram |
 | T22 | K07/K08: beställaren äger utrustningen eller har öppet protokoll | Ingen automatisk ändringsrätt; rättigheter, verktyg, kompetens, redigerbara original och verifiering behöver säkras |
+| T23 | K04 och K07 jämförs | A avser integrerad leverantörslösning, B styrning i beställarens automationsmiljö; kombinationen nämns; fördelar, förutsättningar och begränsningar för alla tre |
+| T24 | K06: beställaren föreskriver intern programstruktur trots uppfyllt funktionsbehov | Skilj resultat, utförande och överlämning; diskutera motivering och verifiering utan generell föreskrift |
+| T25 | K07: känslighetsexempel med extra förvaltningskostnad i B | Efter 25 år A 505, B 515; även återkommande förändringar kan ge högre B-kostnad. Ingen kategorisk rekommendation |
+| T26 | K08: stabil standardfunktion respektive återkommande anpassning | Både integrerad, beställaranpassad och kombinerad lösning kan utredas; återkoppling utgår från deltagarens motivering, inte förväntad arkitektur |
 
 Logga datum, modell, miljö, indata, faktiskt resultat, begränsningar och åtgärd. Separera strukturell kontroll från fakta-, användar- och plattformstest.
