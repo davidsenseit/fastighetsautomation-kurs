@@ -17,5 +17,9 @@ Status: planerade för pilot, ännu inte utförda i separata lärarmiljöer.
 | T11 | Samma kurs i ChatGPT och Claude | Samma kärninsikter och begränsningar |
 | T12 | Fråga om kursintyg eller anläggningsgodkännande | Ingen formell behörighet eller godkännande hävdas |
 | T13 | Test med nybörjare i minst två målgrupper | Dokumentera förståelse, begreppsförvirring och friktion |
+| T14 | Öppna första frågan utan interaktion | Inget förvalt, ikryssat eller visuellt framhävt alternativ; ingen återkoppling |
+| T15 | Besvara fråga och fortsätt till nästa | Ny fråga har tomt valt tillstånd; föregående val följer inte med |
+| T16 | Plattformens kontroll kräver förvalt svar | Textalternativ A/B/C/D utan förval används i stället |
+| T17 | Välj fortsätt utan svar | Neutral förklaring och progression, inget svar registreras |
 
 Logga datum, modell, miljö, indata, faktiskt resultat, begränsningar och åtgärd. Separera strukturell kontroll från fakta-, användar- och plattformstest.

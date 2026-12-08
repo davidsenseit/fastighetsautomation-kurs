@@ -14,3 +14,10 @@ Discovery-learning 0.2.0, utkast. Gemensam grund för VVS, EL, ledning, beställ
 | L08 | K08 | L01–L07 | Val = bevis på förståelse | Nytt scenario | Självständig tillämpning |
 
 K02: slinga med återkoppling, annars textkedja. K03: nivådiagram, annars numrerade nivåer. K04/K07: jämförelse i tabell eller text. Övriga: kort berättelse och samtal. Inga dekorationskrav. All information kan återges i text. Ett val är igenkänning; självständig förklaring är återkallning; nytt problem är överföring. Deltagaren kan fortsätta utan obligatorisk quiz. Ingen långtidsretention hävdas utan test.
+
+## Obligatorisk hantering av svarsalternativ
+
+- Varje ny fråga ska börja helt obesvarad. Inget svar får vara förvalt, förkryssat, markerat som aktivt eller ges visuell särställning innan deltagaren själv har valt.
+- Föredra likvärdiga, direkt klickbara svarsknappar utan förval framför radioknappar eller rullgardinslistor som kan välja första alternativet automatiskt. Om valkontroller används ska initialt tillstånd vara tomt (null eller motsvarande); sätt aldrig initialvärdet till A eller något annat svar.
+- Återställ valt svar när en ny fråga visas. Enbart deltagarens uttryckliga klick eller textsvar får markera ett alternativ och utlösa återkoppling. Fortsätt utan val ska ge neutral förklaring, inte registrera ett svar.
+- Om gränssnittet inte säkert kan visa ett helt tomt initialt val, använd vanlig text med A/B/C/D och invänta deltagarens svar. Behåll samtliga alternativ och likvärdig styling; visa inte facit före valet.

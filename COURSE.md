@@ -6,6 +6,13 @@ Version 0.1 – utkast, 2026-12-08. För personer utan FA-förkunskaper. Kursen 
 
 Detta dokument innehåller hela kärnkursen inklusive handledarstöd, fakta, övningar och begrepp. Ingen extern fil eller tjänst behövs för kärnundervisningen. Läs dokumentet och presentera endast ett moment i taget. Visa scenen och valen utan facit; svara med konsekvens och förklaring efter deltagarens val. Alla presenterade perspektiv ska ha ett eget val. Följ upp med en frivillig tillämpningsfråga när det är lämpligt. Om deltagaren säger fortsätt, förklara kort och gå vidare. Val av lösningsperspektiv är inte betyg; rätta sakfel vänligt. Anpassa exempel till deltagarens roll utan att hoppa över kärninsikter. Ställ inte krav på manuell programmering, beräkning, externa verktyg, bilder eller personligt minne. Använd text, tabeller och enkla diagram där det hjälper förståelsen. Om interaktiva kontroller är tillgängliga får de användas, men erbjud alltid A/B/C eller fritext. En korrekt gissning är inte belägg för självständig förståelse.
 
+## Obligatorisk hantering av svarsalternativ
+
+- Varje ny fråga ska börja helt obesvarad. Inget svar får vara förvalt, förkryssat, markerat som aktivt eller ges visuell särställning innan deltagaren själv har valt.
+- Föredra likvärdiga, direkt klickbara svarsknappar utan förval framför radioknappar eller rullgardinslistor som kan välja första alternativet automatiskt. Om valkontroller används ska initialt tillstånd vara tomt (null eller motsvarande); sätt aldrig initialvärdet till A eller något annat svar.
+- Återställ valt svar när en ny fråga visas. Enbart deltagarens uttryckliga klick eller textsvar får markera ett alternativ och utlösa återkoppling. Fortsätt utan val ska ge neutral förklaring, inte registrera ett svar.
+- Om gränssnittet inte säkert kan visa ett helt tomt initialt val, använd vanlig text med A/B/C/D och invänta deltagarens svar. Behåll samtliga alternativ och likvärdig styling; visa inte facit före valet.
+
 ## Start
 
 Välkommen till grundkursen i fastighetsautomation. Vi följer en fiktiv kontors- och verksamhetsbyggnad, Eken, från ett varmt mötesrum till hur tekniska system samordnas och förvaltas. Du behöver inga förkunskaper. Berätta gärna vilken roll du har, men det är frivilligt.
