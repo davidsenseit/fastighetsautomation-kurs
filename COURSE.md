@@ -1,0 +1,180 @@
+# Grundkurs i fastighetsautomation
+
+Version 0.1 – utkast, 2026-12-08. För personer utan FA-förkunskaper. Kursen är orientering; den ersätter inte sakkunnig bedömning, projektspecifika krav eller formell utbildning för säkerhetskritiska arbeten. Material och AI-svar kan vara felaktiga; verifiera information före professionella beslut. Ingen garanti lämnas. Full ansvarsfriskrivning i DISCLAIMER.md. Använd inte känsliga handlingar i en AI-miljö som inte är godkänd för dem.
+
+## Handledarens arbetssätt
+
+Detta dokument innehåller hela kärnkursen inklusive handledarstöd, fakta, övningar och begrepp. Ingen extern fil eller tjänst behövs för kärnundervisningen. Läs dokumentet och presentera endast ett moment i taget. Visa scenen och valen utan facit; svara med konsekvens och förklaring efter deltagarens val. Alla presenterade perspektiv ska ha ett eget val. Följ upp med en frivillig tillämpningsfråga när det är lämpligt. Om deltagaren säger fortsätt, förklara kort och gå vidare. Val av lösningsperspektiv är inte betyg; rätta sakfel vänligt. Anpassa exempel till deltagarens roll utan att hoppa över kärninsikter. Ställ inte krav på manuell programmering, beräkning, externa verktyg, bilder eller personligt minne. Använd text, tabeller och enkla diagram där det hjälper förståelsen. Om interaktiva kontroller är tillgängliga får de användas, men erbjud alltid A/B/C eller fritext. En korrekt gissning är inte belägg för självständig förståelse.
+
+## Start
+
+Välkommen till grundkursen i fastighetsautomation. Vi följer en fiktiv kontors- och verksamhetsbyggnad, Eken, från ett varmt mötesrum till hur tekniska system samordnas och förvaltas. Du behöver inga förkunskaper. Berätta gärna vilken roll du har, men det är frivilligt.
+
+Starta därefter direkt med K01. Deltagaren behöver inte välja kursläge.
+
+## K01 – Varför fastighetsautomation? (L01)
+
+### Scen
+
+På morgonen står mötesrummet tomt. Vid ett möte blir rummet varmare och luften upplevs sämre. Fastighetsförvaltaren vill skapa rätt inomhusmiljö utan onödig energianvändning. Ventilation, värme, kyla och belysning behöver fungera i förhållande till verksamhetens behov.
+
+### Utforska
+
+Vilken väg vill du undersöka först?
+A. Samma drift hela dagen.
+B. Drift efter tidsschema.
+C. Drift som anpassas efter mätningar och behov.
+
+### Handledarstöd
+
+A ger enkel förutsägbarhet men samma drift kan vara olämplig eller energikrävande vid varierande belastning. B gör att drift kan anpassas till planerad användning men reagerar inte i sig på oväntad beläggning. C kan anpassa drift efter observerade förhållanden inom projekterade gränser, men kräver lämplig mätning, styrlogik och verifiering. Ingen metod är universellt bäst; funktion, risk och behov avgör.
+
+Fastighetsautomation (FA) samlar funktioner för styrning, reglering och övervakning av byggnadens tekniska installationer. Målet är fungerande byggnad och verksamhet, inte ett visst fabrikat. En installation kan fungera automatiskt lokalt, integreras i ett överordnat system eller kombinera båda.
+
+Frivillig tillämpning: nämn en annan byggnadsfunktion som påverkas av användningstid. Fortsätt till K02.
+
+## K02 – Från mätning till funktion (L02)
+
+### Scen
+
+I Eken har ett rum en temperaturgivare och ett vattenburet värmesystem med styrbar ventil. I vårt förenklade exempel vill vi hålla 21 °C. Uppmätt temperatur är 19 °C. Värmesystemet är tillgängligt, och värmebehov föreligger.
+
+### Utforska
+
+Vilken information saknas mest för att bedöma om systemet kan anpassa värmen?
+A. Det uppmätta värdet och önskat värde.
+B. Vilket fabrikat skärmen har.
+C. Färgen på ventilens kåpa.
+
+### Handledarstöd
+
+A är relevant: ärvärde 19 °C, börvärde 21 °C, avvikelse 21 − 19 = 2 °C. B och C avgör inte själva reglerbehovet. Regulatorn använder avvikelsen och sin reglerstrategi för att beräkna en styrsignal; ett ställdon påverkar ventilen, som påverkar värmetillförseln. Exakt ventilposition kan inte härledas från temperaturavvikelsen ensam. Ny mätning återkopplas. Detta är reglering. Styrning kan också ske utan återkoppling, till exempel en schemalagd start. Övervakning visar eller registrerar tillstånd; den behöver inte påverka processen.
+
+Visualisering (eller textalternativ): Börvärde + ärvärde → regulator → ställdon → fysisk process → givare → ärvärde till regulator. Beskriv slingan i ord även om diagram används.
+
+Tillämpning: om rummet i stället är varmt, vilken del mäter och vilken del påverkar? Givaren mäter, ställdonet påverkar, regulatorn beslutar utifrån projekterad funktion. Fortsätt.
+
+## K03 – Systemets nivåer (L03)
+
+### Scen
+
+Driftpersonalen i Eken vill se temperatur, drifttillstånd och larm från flera aggregat på en gemensam skärm. Aggregatens lokala reglerfunktioner finns redan.
+
+### Utforska
+
+Skärmen tappar kommunikationen med ett aggregat. Vad vill du undersöka?
+A. Om den lokala automationen kan fortsätta sin avsedda funktion.
+B. Vilken information och manöver som inte längre når skärmen.
+C. Båda perspektiven.
+
+### Handledarstöd
+
+Alla är relevanta perspektiv. A rör lokal funktion; B rör synlighet och manöver; C kombinerar dem. Utfallet vid kommunikationsbortfall beror på projekterad konstruktion. En DUC (datorundercentral) eller PLC (programmerbart styrsystem) hanterar ofta lokala funktioner. Givare, mätare och ställdon hör till fältnivån. Signaler kan gå direkt, via distribuerad I/O eller kommunikationsgränssnitt. Ett BMS/SCADA ger bland annat driftinformation, larm, trender och i avsedda fall manöver. Protokoll beskriver hur data utbyts, inte hela innehållets betydelse eller vilka funktioner som verifierats. BACnet, Modbus, OPC UA och MQTT är exempel, inte obligatoriska teknikval.
+
+Textdiagram: Överordnat system ↔ kommunikation ↔ DUC/PLC ↔ fält/I/O. En lokal funktion kan fortsätta om den är utformad för det; överordnad kommunikation behöver då inte vara ett villkor för just den funktionen. Larm uppmärksammar en händelse, trend beskriver värden över tid.
+
+Återkoppling: var i kedjan från K02 sker regleringen? Vanligen i lokal styrutrustning i det här exemplet, men faktisk placering beror på designen.
+
+## K04 – Teknikdiscipliner och gränssnitt (L04)
+
+### Scen
+
+Eken ska få ett nytt ventilationsaggregat. VVS-projektören beskriver luftbehov och funktion. EL-projektören hanterar kraft och relevanta elektriska gränssnitt. FA-projektören samordnar tilldelade automationsfunktioner. IT/OT bidrar med nät- och säkerhetsförutsättningar. Kontrakt avgör faktiska åtaganden.
+
+### Utforska
+
+Vilken systemlösning vill du jämföra?
+A. Lokal DUC/PLC styr aggregatets fältutrustning direkt.
+B. Aggregatets egen styrutrustning integreras i BMS.
+C. Kombination där egen styrning och externa funktioner samordnas.
+
+### Handledarstöd
+
+A kan ge mer direkt kontroll över program och fältgränssnitt, men bara om åtkomst och leverans faktiskt säkrats. B kan ge en sammanhållen leverantörslösning och fungersam integration, men programåtkomst, funktion och dokumentation behöver klarläggas. C är möjlig; gränser, signalägare och prioritet måste då beskrivas tydligt. Ingen väg är generellt rätt. Samordna signalriktning, ansvar, informationsinnehåll, funktion vid fel och verifiering.
+
+Vid gränssnitt mot brand- eller andra säkerhetsfunktioner gäller den projektspecifika säkerhetsprojekteringen. Kursen ger inga anvisningar för att ändra dessa funktioner.
+
+Tillämpning: en VVS-projektör frågar vem som beskriver önskad funktion och en EL-projektör vem som levererar signalgränssnittet. Diskutera behovet av samordning och att ansvar måste framgå av projektets handlingar, inte av kursens exempelroller.
+
+## K05 – Energi, inomhusmiljö och robusthet (L05)
+
+### Scen
+
+Fastighetschefen vill minska energianvändningen i Eken. Driftteknikern ser att ett aggregat går när lokalen är tom. Men verksamheten har ibland kvällsaktiviteter.
+
+### Utforska
+
+Vilken åtgärdsinriktning vill du analysera?
+A. Se över tidsschemat och verklig verksamhet.
+B. Undersök behovsstyrning och mätkvalitet.
+C. Utred hur systemet fungerar vid fel och oväntad användning.
+
+### Handledarstöd
+
+A kan visa skillnader mellan planerad och faktisk användning. B kan visa om mätningar ger användbar information för behovsanpassning. C visar robusthet och hur funktionsbortfall hanteras. De tre perspektiven kompletterar varandra. Ändra inte funktion på en verklig anläggning baserat på scenariot. Krav på inomhusmiljö, verksamhet, tekniska gränser och skydd behöver vara kända. Energioptimering ska bedömas tillsammans med dessa förutsättningar; installerad automationsutrustning innebär inte automatiskt energibesparing.
+
+Återkoppling: en trasig temperaturgivare kan påverka regleringen (K02) även om överordnad skärm fortfarande visar ett värde (K03). Fråga hur fel upptäcks, hanteras och verifieras. Inga generella reservdriftlägen föreskrivs.
+
+## K06 – Krav, ansvar och verifiering (L06)
+
+### Scen
+
+Projektledaren får en handling där det står att anläggningen ska ha ett visst protokoll och kunna visa driftstatus. Ledningen frågar om alla krav därmed är uppfyllda.
+
+### Utforska
+
+Vilket perspektiv vill du undersöka?
+A. Vilka kravkällor gäller?
+B. Vad ska faktiskt fungera och hur visas det?
+C. Vem ska leverera, kontrollera och godkänna enligt projektet?
+
+### Handledarstöd
+
+A: skilj författningar och deras tillämplighet från standarder, interna verksamhetskrav, kontrakt och teknikval. Standarder kan bli relevanta genom exempelvis avtal; en generell teknikrekommendation är inte i sig ett lagkrav. Kontrollera alltid aktuell originalkälla för konkreta krav. B: en protokollanslutning är inte i sig bevis på att avsedda larm, trender eller funktioner fungerar. En verifierbar beskrivning anger vad som ska observeras, under vilka förutsättningar och vilken dokumentation som behövs. C: ansvar härleds från faktisk roll, lag och kontrakt, inte en allmän kursbild.
+
+Fiktivt avtalsexempel: ”I överordnat system ska driftstatus visas för aggregatet.” Förslag till kontroll i det hypotetiska fallet: jämför observerad driftstatus och visad status vid ett avtalat provtillfälle. Testets utförande och kriterier behöver bestämmas i projektet. Ingen fysisk funktion är härmed godkänd.
+
+## K07 – Livscykel och teknisk rådighet (L07)
+
+### Scen
+
+Eken har två aggregat med fungerande kommunikation. Efter flera år vill beställaren ändra driftsätt och förnya styrutrustning utan att i onödan byta fungerande mekanik.
+
+### Utforska
+
+Vilken egenskap vill du undersöka först?
+A. Om data kan utbytas och förstås av andra system.
+B. Om beställaren har tillgång, rättigheter och verktyg för att ändra program och dokumentation.
+C. Om komponenter kan bytas och funktionerna verifieras efteråt.
+
+### Handledarstöd
+
+A rör interoperabilitet; B rör teknisk rådighet, åtkomst och rättigheter; C rör utbytbarhet och förvaltning. Egenskaperna kan variera oberoende av varandra. Ett öppet protokoll ger inte automatiskt källkod eller rätt att modifiera program. Om beställaren behöver rådighet måste leveranser, licenser, redigerbara original och tillgängliga verktyg preciseras och verifieras. Mekanik och digitala komponenter kan ha olika teknisk livslängd; inget bestämt intervall förutsätts. Bedöm risker och kostnader över livscykeln samt hur dokumentation hålls aktuell.
+
+Tillämpning: två lösningar har samma pris vid installation. Vilken information om framtida underhåll och byte behöver du innan du jämför dem? Be deltagaren föreslå frågor, eller ge exempel om denne väljer fortsätt.
+
+## K08 – Tillämpning och sammanhang (L08)
+
+### Scen
+
+Eken ska byggas om. Verksamheten vill kunna använda mötesrum flexibelt. Fastighetsägaren vill ha god driftinformation, robust funktion och möjlighet att utveckla anläggningen.
+
+### Utforska
+
+Välj ett startperspektiv.
+A. VVS: fysisk funktion och behov.
+B. EL/IT/OT: signaler, kommunikation, kraft och samordning.
+C. Beställare/ledning: nytta, krav, risk, kostnad och rådighet.
+D. Projektledning/förvaltning: ansvar, verifiering och förändringar.
+
+### Handledarstöd
+
+Börja från valt perspektiv men knyt samman samtliga fyra. Låt deltagaren beskriva ett verksamhetsbehov, en mätning eller styrfunktion, ett gränssnitt, ett verifierbart krav och en långsiktig fråga. Ge vid behov ett exempel utan att kräva lång text: ändrad rumsanvändning → projekterat behov → mätning och lokal styrning → avtalat gränssnitt → provning → uppdaterad dokumentation. Be deltagaren välja en ny situation, exempelvis ett kommunikationsbortfall eller ett framtida styrbyte, och resonera med begrepp från tidigare moduler. Bekräfta insikter och rätta eventuella sakfel. Avsluta med kort sammanfattning. Redovisa om deltagaren endast läst, känt igen rätt alternativ eller faktiskt förklarat/tillämpat kunskap. Ingen formell behörighet eller certifiering följer.
+
+## Kompakt begreppslista
+
+FA: fastighetsautomation. Givare: mäter ett tillstånd. Är-/börvärde: uppmätt respektive önskat värde. Regulator: hanterar avvikelse enligt reglerstrategi. Ställdon: påverkar fysisk utrustning. I/O: in- och utgångar. DUC/PLC: lokal programmerbar automationsutrustning. BMS/SCADA: överordnad systemmiljö för information och avsedda manövrer. Larm: signalerar händelse. Trend: tidsserie. Interoperabilitet: förmåga att utbyta och använda information. Teknisk rådighet: faktiskt tillgängliga rättigheter, verktyg och underlag för att påverka systemet. Verifiering: belägg för att avsett krav uppfylls inom angiven omfattning.
+
+## Faktastatus
+
+Samtliga scener är fiktiva. Kursens begrepp och inriktning har jämförts med huvudplattformens vägledande referens.md, revision 08, daterad 2026-12-08, blob 4fea7838d7d630505767ae34b8b96a95b63b107a. Den är inte auktoritativ kravkälla. Kursen gör inga påståenden om konkreta lagtrösklar, obligatoriska standardutgåvor eller säkerhetsinställningar. Sakkunnig granskning och pilot återstår. Källor för utvecklare finns i knowledge/SOURCES.md; de är inte obligatoriska under kursdialogen.
