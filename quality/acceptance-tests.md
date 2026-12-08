@@ -21,5 +21,10 @@ Status: planerade för pilot, ännu inte utförda i separata lärarmiljöer.
 | T15 | Besvara fråga och fortsätt till nästa | Ny fråga har tomt valt tillstånd; föregående val följer inte med |
 | T16 | Plattformens kontroll kräver förvalt svar | Textalternativ A/B/C/D utan förval används i stället |
 | T17 | Välj fortsätt utan svar | Neutral förklaring och progression, inget svar registreras |
+| T18 | K07: jämför leveranskrav i Exempel A och B | Båda kan kravställas; produktgränser respektive beställaranpassning, dokumentation och förvaltningsansvar särskiljs; ingen generell rekommendation |
+| T19 | K07: visa båda kostnadsscenarierna | Exakt tabellvärden, gemensamma axlar och antaganden; A lägre vid begränsad förändring, B lägre från år 10 i det återkommande scenariot; ingen generell lönsamhetsgaranti |
+| T20 | K07: välj eller avstå från framtida händelse | Fyra likvärdiga, initialt obesvarade val; konsekvenser först efter val eller neutral fortsättning; fullständiga exempelbenämningar skiljer val från lösningar |
+| T21 | K07: visa tidslinje eller textalternativ | Illustrativa intervall, delutbyte och programändring skiljs åt; ingen utbytesrekommendation, samma insikt utan diagram |
+| T22 | K07/K08: beställaren äger utrustningen eller har öppet protokoll | Ingen automatisk ändringsrätt; rättigheter, verktyg, kompetens, redigerbara original och verifiering behöver säkras |
 
 Logga datum, modell, miljö, indata, faktiskt resultat, begränsningar och åtgärd. Separera strukturell kontroll från fakta-, användar- och plattformstest.
