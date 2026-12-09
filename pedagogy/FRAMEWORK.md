@@ -9,7 +9,7 @@ Discovery-learning 0.2.0, utkast. Gemensam grund för VVS, EL, ledning, beställ
 | L03 | K03 | L02 | BMS = lokal reglering | K04/K08 | Rita eller beskriv nivåerna |
 | L04 | K04 | L03 | Integration = all styrning; arkitektur = rådighet | K07/K08 | Identifiera gränssnitt och avvägningar |
 | L05 | K05 | L01/L02/L03 | Energioptimering = sänkt funktion | K08 | Resonera om avvägning |
-| L06 | K06 | L04 | Standard = lagkrav; funktionskrav = detaljkrav = ändringsrätt | K07/K08 | Beskriva verifierbart och motiverat krav |
+| L06 | K06 | L04 | Standard = lagkrav; AMA = lag eller komplett kravspecifikation; funktionskrav = detaljkrav = ändringsrätt | K07/K08 | Skilja kravkällor och beskriva verifierbart, motiverat krav |
 | L07 | K07 | L03/L04/L06 | Öppet protokoll = rådighet; detaljkrav vid leverans = framtida ändringsrätt; högre investering = garanterad besparing | K08 | Skilja kravställning, interoperabilitet, rådighet, utbytbarhet och kostnad |
 | L08 | K08 | L01–L07 | Val = bevis på förståelse | Nytt scenario | Självständig tillämpning |
 
