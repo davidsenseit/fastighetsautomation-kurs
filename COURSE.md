@@ -1,6 +1,6 @@
 # Grundkurs i fastighetsautomation
 
-Version 0.2 – utkast, 2026-12-09. För personer utan FA-förkunskaper. Kursen är orientering; den ersätter inte sakkunnig bedömning, projektspecifika krav eller formell utbildning för säkerhetskritiska arbeten. Material och AI-svar kan vara felaktiga; verifiera information före professionella beslut. Ingen garanti lämnas. Full ansvarsfriskrivning i DISCLAIMER.md. Använd inte känsliga handlingar i en AI-miljö som inte är godkänd för dem.
+Version 0.3 – utkast, 2026-12-09. För personer utan FA-förkunskaper. Kursen är orientering; den ersätter inte sakkunnig bedömning, projektspecifika krav eller formell utbildning för säkerhetskritiska arbeten. Material och AI-svar kan vara felaktiga; verifiera information före professionella beslut. Ingen garanti lämnas. Full ansvarsfriskrivning i DISCLAIMER.md. Använd inte känsliga handlingar i en AI-miljö som inte är godkänd för dem.
 
 ## Handledarens arbetssätt
 
@@ -99,7 +99,7 @@ C. Kombination där egen styrning och externa funktioner samordnas.
 
 A kan ge en sammanhållen, standardiserad produkt med färdig funktion och samlad support, men detaljanpassning, programåtkomst och dokumentation behöver klarläggas. B kan ge större utrymme att projektera egna funktioner och styra fältgränssnitt, men kräver projektering, programmering, provning och avtalad tillgång till program och verktyg. C kan kombinera standardfunktioner med anpassning där den behövs, men gränser, signalägare och prioritet måste samordnas. Alla tre kan fungera tillsammans med ett överordnat system; ingen arkitektur garanterar teknisk rådighet, robusthet eller god funktion. Samordna signalriktning, ansvar, informationsinnehåll, funktion vid fel och verifiering. Samma benämningar för A och B återkommer i K07.
 
-Vid gränssnitt mot brand- eller andra säkerhetsfunktioner gäller den projektspecifika säkerhetsprojekteringen. Kursen ger inga anvisningar för att ändra dessa funktioner.
+Vid gränssnitt mot brand- eller andra säkerhetsfunktioner gäller den projektspecifika säkerhetsprojekteringen. Skilj normal styrning och övervakning från maskinens säkerhetsfunktioner. Om FA påverkar en sådan funktion eller förändrar maskinens styrning behöver systemgräns, ansvar och risk bedömas med relevant sakkunnig kompetens. Kursen ger inga anvisningar för att ändra dessa funktioner.
 
 Tillämpning: en VVS-projektör frågar vem som beskriver önskad funktion och en EL-projektör vem som levererar signalgränssnittet. Diskutera behovet av samordning och att ansvar måste framgå av projektets handlingar, inte av kursens exempelroller.
 
@@ -138,6 +138,8 @@ C. Vem ska leverera, kontrollera och godkänna enligt projektet?
 ### Handledarstöd
 
 A: skilj författningar och deras tillämplighet från standarder, interna verksamhetskrav, kontrakt och teknikval. Standarder kan bli relevanta genom exempelvis avtal; en generell teknikrekommendation är inte i sig ett lagkrav. Kontrollera alltid aktuell originalkälla för konkreta krav. B: en protokollanslutning är inte i sig bevis på att avsedda larm, trender eller funktioner fungerar. En verifierbar beskrivning anger vad som ska observeras, under vilka förutsättningar och vilken dokumentation som behövs. C: ansvar härleds från faktisk roll, lag och kontrakt, inte en allmän kursbild.
+
+Introducera kort ISO 16484-serien som en referens för byggnadsautomation: projektgenomförande, utrustning, funktioner och kommunikation. BACnet är en del av serien och ett möjligt teknikval; projektets behov och avtal avgör vilka delar som är relevanta.
 
 Förklara kort AMA (Allmän material- och arbetsbeskrivning) som branschgemensamma referenskrav och en struktur för projekthandlingar. AMA är inte lag; åberopade referenskrav kan bli avtalskrav. RA stöder beskrivningsarbetet, medan AB 04 och ABT 06 är avtalsvillkor när de avtalats. Beställarens behov måste konkretiseras i projektets handlingar.
 
