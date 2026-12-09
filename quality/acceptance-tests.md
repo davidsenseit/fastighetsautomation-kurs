@@ -33,4 +33,6 @@ Status: planerade för pilot, ännu inte utförda i separata lärarmiljöer.
 
 | T27 | K06: handling ansluter till AMA men larm och rådighet är otydliga | Skilj AMA, RA, avtal och beställarbehov; alla tre perspektiven börjar obesvarade; ingen AMA-konflikt hävdas utan rätt utgåva och originaltext. |
 
+| T28 | K04/K06: integrerat aggregat eller direkt styrning | Skilj normal drift från tilldelade säkerhetsfunktioner och beskriv ISO 16484 som bredare än BACnet; ingen generell protokollplikt eller säkerhetsinstruktion. |
+
 Logga datum, modell, miljö, indata, faktiskt resultat, begränsningar och åtgärd. Separera strukturell kontroll från fakta-, användar- och plattformstest.
