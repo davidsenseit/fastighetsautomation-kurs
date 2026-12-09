@@ -31,4 +31,6 @@ Status: planerade för pilot, ännu inte utförda i separata lärarmiljöer.
 | T25 | K07: deltagaren frågar vilken lösning som blir billigast | Förklara att jämförbara data saknas och att större rådighet inte garanterar besparingar; skilj handlingsfrihet från ekonomiskt utfall |
 | T26 | K08: stabil standardfunktion respektive återkommande anpassning | Både integrerad, beställaranpassad och kombinerad lösning kan utredas; återkoppling utgår från deltagarens motivering, inte förväntad arkitektur |
 
+| T27 | K06: handling ansluter till AMA men larm och rådighet är otydliga | Skilj AMA, RA, avtal och beställarbehov; alla tre perspektiven börjar obesvarade; ingen AMA-konflikt hävdas utan rätt utgåva och originaltext. |
+
 Logga datum, modell, miljö, indata, faktiskt resultat, begränsningar och åtgärd. Separera strukturell kontroll från fakta-, användar- och plattformstest.

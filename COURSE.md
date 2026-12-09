@@ -1,6 +1,6 @@
 # Grundkurs i fastighetsautomation
 
-Version 0.1 – utkast, 2026-12-08. För personer utan FA-förkunskaper. Kursen är orientering; den ersätter inte sakkunnig bedömning, projektspecifika krav eller formell utbildning för säkerhetskritiska arbeten. Material och AI-svar kan vara felaktiga; verifiera information före professionella beslut. Ingen garanti lämnas. Full ansvarsfriskrivning i DISCLAIMER.md. Använd inte känsliga handlingar i en AI-miljö som inte är godkänd för dem.
+Version 0.2 – utkast, 2026-12-09. För personer utan FA-förkunskaper. Kursen är orientering; den ersätter inte sakkunnig bedömning, projektspecifika krav eller formell utbildning för säkerhetskritiska arbeten. Material och AI-svar kan vara felaktiga; verifiera information före professionella beslut. Ingen garanti lämnas. Full ansvarsfriskrivning i DISCLAIMER.md. Använd inte känsliga handlingar i en AI-miljö som inte är godkänd för dem.
 
 ## Handledarens arbetssätt
 
@@ -139,6 +139,16 @@ C. Vem ska leverera, kontrollera och godkänna enligt projektet?
 
 A: skilj författningar och deras tillämplighet från standarder, interna verksamhetskrav, kontrakt och teknikval. Standarder kan bli relevanta genom exempelvis avtal; en generell teknikrekommendation är inte i sig ett lagkrav. Kontrollera alltid aktuell originalkälla för konkreta krav. B: en protokollanslutning är inte i sig bevis på att avsedda larm, trender eller funktioner fungerar. En verifierbar beskrivning anger vad som ska observeras, under vilka förutsättningar och vilken dokumentation som behövs. C: ansvar härleds från faktisk roll, lag och kontrakt, inte en allmän kursbild.
 
+Förklara AMA (Allmän material- och arbetsbeskrivning) som branschgemensamma referenskrav och en kodstruktur för projekthandlingar. AMA VVS & Kyla och AMA EL är relevanta för styr- och övervakningssystem; AMA AF stöder administrativa föreskrifter. RA ger råd för beskrivningsarbetet, inte automatiska entreprenadkrav. AB 04 och ABT 06 är i stället avtalsvillkor när de avtalats. AMA är inte lag: den tekniska beskrivningen anger vilken AMA-utgåva som tillämpas, relevanta överordnade kodkrav följer med enligt pyramidregeln och avvikande beskrivningstext har företräde framför AMA-text enligt dess tillämpningsregler. Projektets handlingar och avtal avgör den konkreta leveransen.
+
+Frivillig följdfråga (visa separat, utan förval eller facit): Om handlingen ansluter till AMA men inte säger vilken larmhantering eller vilka redigerbara original beställaren behöver, vad vill du undersöka?
+
+A. Vad de åberopade AMA-koderna faktiskt kräver.
+B. Hur verksamhetens behov kan konkretiseras i handlingarna.
+C. Hur projektets ansvar och acceptansprov ska avtalas.
+
+Efter valet: A – kontrollera åberopad utgåva, angivna och överordnade koder samt avvikande projekttext; utan originaltext kan AMA-efterlevnad inte bedömas. B – konkretisera avsedda funktioner och dokumentation utifrån behov; AMA-anslutning ger inte automatiskt teknisk rådighet. C – tydliggör ansvar och verifiering enligt avtal, oavsett teknisk lösning. Alla tre perspektiven kompletterar varandra. Vid fortsatt progression utan val, sammanfatta neutralt.
+
 Fiktivt avtalsexempel: ”I överordnat system ska driftstatus visas för aggregatet.” Förslag till kontroll i det hypotetiska fallet: jämför observerad driftstatus och visad status vid ett avtalat provtillfälle. Testets utförande och kriterier behöver bestämmas i projektet. Ingen fysisk funktion är härmed godkänd.
 
 Skilj även krav på resultat (vad systemet ska åstadkomma), krav på utförande (hur en funktion ska realiseras där det är motiverat) och krav på överlämning (vilka underlag, dokumentformat, åtkomster och avtalade rättigheter som ska finnas). Exempel: en beställare kan behöva en viss larmhantering i hela sitt fastighetsbestånd, men om en standardlösning redan uppfyller behovet finns inte nödvändigtvis skäl att föreskriva intern programstruktur. När detaljkrav eller redigerbara original behövs ska de beskrivas och kunna verifieras. Återknyt i K07 till skillnaden mellan att få rätt funktion vid leverans och att kunna ändra den senare.
@@ -226,7 +236,7 @@ Börja från valt perspektiv men knyt samman samtliga fyra. Låt deltagaren besk
 
 ## Kompakt begreppslista
 
-FA: fastighetsautomation. Givare: mäter ett tillstånd. Är-/börvärde: uppmätt respektive önskat värde. Regulator: hanterar avvikelse enligt reglerstrategi. Ställdon: påverkar fysisk utrustning. I/O: in- och utgångar. DUC/PLC: lokal programmerbar automationsutrustning. BMS/SCADA: överordnad systemmiljö för information och avsedda manövrer. Larm: signalerar händelse. Trend: tidsserie. Interoperabilitet: förmåga att utbyta och använda information. Kravställningsfrihet: praktisk möjlighet att få avsedda funktions- och dokumentationskrav genomförda vid leverans. Teknisk rådighet: faktiskt tillgängliga rättigheter, verktyg och underlag för att påverka systemet. Livscykelkostnad: kostnader över en vald analysperiod, jämförda på likvärdiga grunder. Verifiering: belägg för att avsett krav uppfylls inom angiven omfattning.
+FA: fastighetsautomation. Givare: mäter ett tillstånd. Är-/börvärde: uppmätt respektive önskat värde. Regulator: hanterar avvikelse enligt reglerstrategi. Ställdon: påverkar fysisk utrustning. I/O: in- och utgångar. DUC/PLC: lokal programmerbar automationsutrustning. BMS/SCADA: överordnad systemmiljö för information och avsedda manövrer. Larm: signalerar händelse. Trend: tidsserie. Interoperabilitet: förmåga att utbyta och använda information. Kravställningsfrihet: praktisk möjlighet att få avsedda funktions- och dokumentationskrav genomförda vid leverans. Teknisk rådighet: faktiskt tillgängliga rättigheter, verktyg och underlag för att påverka systemet. Livscykelkostnad: kostnader över en vald analysperiod, jämförda på likvärdiga grunder. AMA: branschgemensamma referenskrav och beskrivningsstruktur. RA: råd vid upprättande av beskrivningar. Verifiering: belägg för att avsett krav uppfylls inom angiven omfattning.
 
 ## Faktastatus
 
